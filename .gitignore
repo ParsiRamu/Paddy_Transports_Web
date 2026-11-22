@@ -26,3 +26,9 @@ dist-ssr
 .env
 .env.*
 !.env.example
+
+
+backup_firestore_2026-11-21T06-05-49-521Z.json
+backup_firestore_2026-11-21T06-15-07-950Z.json
+backup_firestore_2026-11-22T06-04-37-169Z.json
+backup_firestore_2026-11-22T06-09-04-258Z.json
